@@ -4,6 +4,13 @@
 
 **Michalska-Saint Research** is a joint research practice working on **non-financial risk management**: the risks that sit outside market, credit and liquidity, and that tend to be the hardest to measure, own and govern.
 
+#### Researchers
+
+| | |
+| --- | --- |
+| **Dr Joanna Michalska** | PhD in Enterprise Risk Management, Brunel University London. Founder of Ethica Group Ltd. Previously spent more than two decades in senior risk, governance and transformation roles at JPMorgan and HSBC. [ORCID 0009-0002-1177-2500](https://orcid.org/0009-0002-1177-2500) |
+| **James Saint** | Founder of Intervene Limited. Researches intervention readiness, risk science and AI safety in high-consequence systems. [ORCID 0009-0007-6370-803X](https://orcid.org/0009-0007-6370-803X) |
+
 #### Research areas
 
 - **Operational risk and resilience:** loss events, control failure and continuity of critical services
