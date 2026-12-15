@@ -13,11 +13,10 @@
 
 #### Research areas
 
-- **Operational risk and resilience:** loss events, control failure and continuity of critical services
-- **Conduct and compliance risk:** how misconduct emerges, is detected and is remediated
-- **Model, technology and AI risk:** oversight of automated and AI-enabled decision systems
-- **Third-party and outsourcing risk:** dependency and concentration across supply chains
-- **Risk governance and culture:** accountability, escalation and the evidence boards rely on
+- **AI governance and executive authority:** how accountability holds as decisions move into automated systems
+- **Human oversight and intervention:** whether people can detect, escalate and stop consequential systems in time
+- **Operational risk and control effectiveness:** whether controls work under pressure, not just on paper
+- **Enterprise risk management in regulated industries:** governance architecture for banks and financial services
 
 #### What lives here
 
